@@ -1,0 +1,29 @@
+body,html{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(hanako\ y\ yashiro.jpg) center center;
+    background-size: cover;
+}
+.contenedor{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(245, 232, 220);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(102, 39, 55);
+}
+.boton-redireccion{
+    background-color: #FD5E4B;
+    color: rgb(245, 232, 220);
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.boton-redireccion:hover{
+    background-color: #ff4f3b;
+}
